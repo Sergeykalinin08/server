@@ -1,0 +1,14 @@
+quest:
+  duration_seconds: 120
+  required_blocks: 10
+  reward_xp: 50
+
+messages:
+  prefix: "&6&l[WoodQuest] &r"
+  start: "&eКвест начат! Срубите %blocks% блоков дерева за %time% секунд."
+  progress: "&7Прогресс: &a%current%/%required%"
+  success: "&aКвест выполнен! Вы получили %xp% опыта."
+  fail: "&cКвест провален! Вы погибли или время вышло."
+  already_active: "&cУ вас уже есть активный квест."
+  no_active: "&cУ вас нет активного квеста."
+  stats: "&7Выполнено: &a%completed% &7| Провалено: &c%failed%"
